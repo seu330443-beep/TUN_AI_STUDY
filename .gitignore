@@ -1,0 +1,15 @@
+.env
+server/.env
+node_modules/
+server/node_modules/
+server/*.log
+.gradle/
+build/
+app/build/
+local.properties
+*_backup.java
+MainActivity_before_*.java
+
+MainActivity_stable.java
+server/*_backup.js
+server/server.js
